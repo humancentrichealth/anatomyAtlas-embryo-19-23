@@ -1,0 +1,9 @@
+{
+  "job": "EMBRYO-19-23",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Five separate native late Carnegie teaching preparations, CS19\u2013CS23, preserve staged digital web regression, metanephric ascent, early ventricular communication and later ventricular septation. The CS23 primary resolves the five secondary brain vesicle territories, chondrocranium and Meckel cartilage, cardiac chambers and pericardial space, umbilical coelom with intact bowel and bilateral limbs with continuous wrist and ankle tissue and distinct digital interzones.",
+  "openScope": "Source-guided authored geometry uses enlarged display coordinates with a separate crown\u2013rump calibration per preparation. These are morphology classes and representative postfertilization timings, with clinical gestational dating recorded separately. The retained cardiac chamber witnesses cover atrioventricular portions and atrial communication, with complete systemic and pulmonary circulation outside scope. The modeled cord preparation represents the primary loop and selected bends, and vessel and microscopic organ morphometry remain pending. Clinical and visitor runtime validation remain pending.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave83\\embryo-cs19-cs23-complete-r3"
+}

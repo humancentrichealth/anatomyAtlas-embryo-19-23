@@ -1,0 +1,2214 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "EMBRYO-19-23",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3",
+  "producer": "w83-p3-embryo-cs19-cs23-complete",
+  "candidateRun": "canonical",
+  "geometryAttempt": "native-w",
+  "hmc": "C:\\github\\synth\\production\\anatomy-wave83\\embryo-cs19-cs23-complete-r3\\canonical\\human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.hmc",
+  "candidateMember": "outputs/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.10d",
+  "fieldMember": "outputs/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.sdfb",
+  "meshTriangleCount": 35368,
+  "reopenMatch": true,
+  "scope": "Five separate native late Carnegie teaching preparations, CS19–CS23, preserve staged digital web regression, metanephric ascent, early ventricular communication and later ventricular septation. The CS23 primary resolves the five secondary brain vesicle territories, chondrocranium and Meckel cartilage, cardiac chambers and pericardial space, umbilical coelom with intact bowel and bilateral limbs with continuous wrist and ankle tissue and distinct digital interzones.",
+  "openScope": "Source-guided authored geometry uses enlarged display coordinates with a separate crown–rump calibration per preparation. These are morphology classes and representative postfertilization timings, with clinical gestational dating recorded separately. The retained cardiac chamber witnesses cover atrioventricular portions and atrial communication, with complete systemic and pulmonary circulation outside scope. The modeled cord preparation represents the primary loop and selected bends, and vessel and microscopic organ morphometry remain pending. Clinical and visitor runtime validation remain pending.",
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#cs23-five-vesicle-cerebral-ventricular-neurocoel-lumen": {
+      "mode": "enclosed",
+      "side": "median",
+      "member": "outputs/sections/neurocoel.json",
+      "sourceSha256": "72c68b79cf03df2101f328d96fbbdbd7d3800be81d04da32355d9f281e18732f",
+      "genuineLumenTriangles": 2244,
+      "excludedBoundaryTriangles": 2,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/neurocoel-physical-contour.json",
+        "sha256": "f106e265c65f7cf92d0954ca1e0eafb372959816b6023dbf0eeb9256c2c25b95",
+        "bytes": 2628
+      },
+      "constituentIri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#cs23-five-vesicle-cerebral-ventricular-neurocoel-lumen",
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/neurocoel-physical-contour.json",
+          "sha256": "f106e265c65f7cf92d0954ca1e0eafb372959816b6023dbf0eeb9256c2c25b95",
+          "bytes": 2628
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-neurocoel/export/neurocoel-registered.10d",
+          "sha256": "72c68b79cf03df2101f328d96fbbdbd7d3800be81d04da32355d9f281e18732f",
+          "bytes": 621376
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-neurocoel/export/neurocoel-registered.sdfb",
+          "sha256": "c083d86db88eb57edfad22c367b9fb881ea1ff0df7ad6badc1aee6358ddc5dc5",
+          "bytes": 508096
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-neurocoel/export/sections/neurocoel.json",
+          "sha256": "165f4362af4977079f2e7dba008ed54f616249b6cd79be41dfacc8b836710a75",
+          "bytes": 1447
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.10d",
+          "sha256": "1417e22d7d1011451b2132943507a279f744b6a241d2f2e243f522d5c9730c9c",
+          "bytes": 1411968
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/right-lateral-to-caudal-neurocoel.json",
+          "sha256": "d9898ac9bebd80b72bdbd2dd7c6c075b598987096dc9062fb94d1b6c06d79ccd",
+          "bytes": 8933
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/left-lateral-to-caudal-neurocoel.json",
+          "sha256": "0d79bcc1c75c0c2390bdeccf5cd7ee2abfb66132c59c01d5017393165ad4657c",
+          "bytes": 7252
+        }
+      ],
+      "nativeRoutes": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/right-lateral-to-caudal-neurocoel.json",
+          "sha256": "d9898ac9bebd80b72bdbd2dd7c6c075b598987096dc9062fb94d1b6c06d79ccd",
+          "bytes": 8933
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/left-lateral-to-caudal-neurocoel.json",
+          "sha256": "0d79bcc1c75c0c2390bdeccf5cd7ee2abfb66132c59c01d5017393165ad4657c",
+          "bytes": 7252
+        }
+      ],
+      "counterparts": []
+    },
+    "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#cs23-septating-four-chamber-pericardial-cardiac-lumen": {
+      "mode": "enclosed",
+      "side": "left",
+      "member": "outputs/sections/left-atrioventricular.json",
+      "sourceSha256": "2f77eb30528b5059415568e1a02961cb0c7d85ed357b816c7ebc98fb1baae5b8",
+      "genuineLumenTriangles": 1050,
+      "excludedBoundaryTriangles": 2,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/left-atrioventricular-physical-contour.json",
+        "sha256": "744ed9ccc8105b45f8bf744194a45f808219b25299aed874c1f94741be66d80c",
+        "bytes": 2692
+      },
+      "constituentIri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#cs23-left-atrioventricular-blood-lumen",
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/left-atrioventricular-physical-contour.json",
+          "sha256": "744ed9ccc8105b45f8bf744194a45f808219b25299aed874c1f94741be66d80c",
+          "bytes": 2692
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-s/field-left-atrioventricular/export/left-atrioventricular-registered.10d",
+          "sha256": "2f77eb30528b5059415568e1a02961cb0c7d85ed357b816c7ebc98fb1baae5b8",
+          "bytes": 278784
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-s/field-left-atrioventricular/export/left-atrioventricular-registered.sdfb",
+          "sha256": "92ec1ae3a01c6f4da16751decef1e84324f5d5c70b2fd1e2a24271be415082ca",
+          "bytes": 225856
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-s/field-left-atrioventricular/export/sections/left-atrioventricular.json",
+          "sha256": "c387c85317457fb20ffff5e5d55bd9d06f7abf7c7dd1649d163eb6257242e4e5",
+          "bytes": 1446
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.10d",
+          "sha256": "1417e22d7d1011451b2132943507a279f744b6a241d2f2e243f522d5c9730c9c",
+          "bytes": 1411968
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/atrioventricular-and-interatrial-passage.json",
+          "sha256": "7f2bbb819a1d45cacfb4b2cf397f9bc1e609a4496a6258120dc01e25203b3f69",
+          "bytes": 10468
+        }
+      ],
+      "nativeRoutes": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/atrioventricular-and-interatrial-passage.json",
+          "sha256": "7f2bbb819a1d45cacfb4b2cf397f9bc1e609a4496a6258120dc01e25203b3f69",
+          "bytes": 10468
+        }
+      ],
+      "counterparts": [
+        {
+          "mode": "enclosed",
+          "side": "right",
+          "member": "outputs/sections/right-atrioventricular.json",
+          "sourceSha256": "f5bfc8c6eb9229a94f61518a2417e4b3eda07013a29b8852f4e2f89201060496",
+          "genuineLumenTriangles": 1056,
+          "excludedBoundaryTriangles": 2,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/right-atrioventricular-physical-contour.json",
+            "sha256": "9ed257ba28cd95fdb29a6791ebecc3411f0d06c6b9d40d73addf613c9c5a2e47",
+            "bytes": 2697
+          },
+          "constituentIri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#cs23-right-atrioventricular-blood-lumen",
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/right-atrioventricular-physical-contour.json",
+              "sha256": "9ed257ba28cd95fdb29a6791ebecc3411f0d06c6b9d40d73addf613c9c5a2e47",
+              "bytes": 2697
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-s/field-right-atrioventricular/export/right-atrioventricular-registered.10d",
+              "sha256": "f5bfc8c6eb9229a94f61518a2417e4b3eda07013a29b8852f4e2f89201060496",
+              "bytes": 278784
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-s/field-right-atrioventricular/export/right-atrioventricular-registered.sdfb",
+              "sha256": "ab96b5e5d220e19b6eafeed4c5f4000fe5f71721f2242b679b4dbddda5d89764",
+              "bytes": 225856
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-s/field-right-atrioventricular/export/sections/right-atrioventricular.json",
+              "sha256": "c5c5b08af82625d11e110fa4527c7914cf5766a87fd9a71d3ca7308a34591eeb",
+              "bytes": 1446
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.10d",
+              "sha256": "1417e22d7d1011451b2132943507a279f744b6a241d2f2e243f522d5c9730c9c",
+              "bytes": 1411968
+            }
+          ]
+        },
+        {
+          "mode": "enclosed",
+          "side": "pericardium",
+          "member": "outputs/sections/pericardium.json",
+          "sourceSha256": "224deda0a1e110244522ffa5ac0b95c85b0a48338b7ca1f8c10b2d044a980b00",
+          "genuineLumenTriangles": 17346,
+          "excludedBoundaryTriangles": 0,
+          "offTargetComponents": 0,
+          "boundaryComparison": {
+            "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/pericardium-physical-contour.json",
+            "sha256": "b07fe96bd3011774af822054615e7dc8d022ec448a2ede3cacdff2f9dcea090f",
+            "bytes": 2768
+          },
+          "constituentIri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#cs23-free-pericardial-coelom",
+          "artifacts": [
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/pericardium-physical-contour.json",
+              "sha256": "b07fe96bd3011774af822054615e7dc8d022ec448a2ede3cacdff2f9dcea090f",
+              "bytes": 2768
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-pericardium/export/pericardium-registered.10d",
+              "sha256": "224deda0a1e110244522ffa5ac0b95c85b0a48338b7ca1f8c10b2d044a980b00",
+              "bytes": 1301952
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-pericardium/export/pericardium-registered.sdfb",
+              "sha256": "3ec10ec75ae90ed3e8f5caf2fae1d1d616ae40603d313cfe38b17b4a9c605727",
+              "bytes": 1134784
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-pericardium/export/sections/pericardium.json",
+              "sha256": "5a018d0dcfa822038a77c6c16fe61584cc9946cfaa940eab9028e568b320df22",
+              "bytes": 1451
+            },
+            {
+              "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.10d",
+              "sha256": "1417e22d7d1011451b2132943507a279f744b6a241d2f2e243f522d5c9730c9c",
+              "bytes": 1411968
+            }
+          ]
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#cs23-umbilical-coelomic-midgut-herniation-lumen": {
+      "mode": "enclosed",
+      "side": "umbilical-coelom",
+      "member": "outputs/sections/umbilical-coelom.json",
+      "sourceSha256": "ec7642e10b769077f882d4e6626373f9c37ab37d349c367f9a6ba1e8ea192fe7",
+      "genuineLumenTriangles": 6976,
+      "excludedBoundaryTriangles": 12,
+      "offTargetComponents": 0,
+      "boundaryComparison": {
+        "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/umbilical-coelom-physical-contour.json",
+        "sha256": "adeba8466847eddd997dc2f5185412f22a8d687366c08ffaaa35b2b653d41614",
+        "bytes": 2945
+      },
+      "constituentIri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#cs23-umbilical-coelomic-midgut-herniation-lumen",
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/umbilical-coelom-physical-contour.json",
+          "sha256": "adeba8466847eddd997dc2f5185412f22a8d687366c08ffaaa35b2b653d41614",
+          "bytes": 2945
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-umbilical-coelom/export/umbilical-coelom-registered.10d",
+          "sha256": "ec7642e10b769077f882d4e6626373f9c37ab37d349c367f9a6ba1e8ea192fe7",
+          "bytes": 310848
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-umbilical-coelom/export/umbilical-coelom-registered.sdfb",
+          "sha256": "3d50cd06dc4c99b134e3ffa8a230b8fb795956839a677f55a4214153416705bd",
+          "bytes": 235072
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-umbilical-coelom/export/sections/umbilical-coelom.json",
+          "sha256": "6864f266ba37e4c8f885ecf3cd1bb2e9f2eb71d4723db808295869bf245bfe88",
+          "bytes": 1438
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.10d",
+          "sha256": "1417e22d7d1011451b2132943507a279f744b6a241d2f2e243f522d5c9730c9c",
+          "bytes": 1411968
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/trunk-through-umbilical-ostium.json",
+          "sha256": "471d4bab850e3c6ace25c28453ea5881cff060491ad54780485dcb16a6d2ce46",
+          "bytes": 5650
+        }
+      ],
+      "nativeRoutes": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/trunk-through-umbilical-ostium.json",
+          "sha256": "471d4bab850e3c6ace25c28453ea5881cff060491ad54780485dcb16a6d2ce46",
+          "bytes": 5650
+        }
+      ],
+      "counterparts": []
+    }
+  },
+  "planeReviews": {
+    "midsagittal-cs23-five-vesicle-brain-and-midgut-loop": {
+      "member": "outputs/sections/midsagittal-cs23-five-vesicle-brain-and-midgut-loop.json",
+      "reason": "Exact midsagittal tissue control. The median plane traverses the ventricular domain and umbilical preparation. Independently named offset companions resolve the two high-resolution lumen targets.",
+      "registeredCompanions": [
+        "outputs/sections/neurocoel.json",
+        "outputs/sections/umbilical-coelom.json"
+      ]
+    },
+    "coronal-cs23-four-chamber-heart-and-metanephros": {
+      "member": "outputs/sections/coronal-cs23-four-chamber-heart-and-metanephros.json",
+      "reason": "Exact anterior coronal heart control, with a separately registered posterior coronal companion through the true metanephroi. The anterior heart and posterior kidney positions require different depths.",
+      "registeredCompanions": [
+        "outputs/sections/left-atrioventricular.json",
+        "outputs/sections/right-atrioventricular.json",
+        "outputs/sections/pericardium.json",
+        "outputs/sections/metanephroi.json"
+      ]
+    },
+    "axial-cs23-chondrocranium-and-digital-rays": {
+      "member": "outputs/sections/axial-cs23-chondrocranium-and-digital-rays.json",
+      "reason": "Exact superior axial chondrocranial control. Registered distal hand and foot cutoff fields show the digits at their independent limb levels.",
+      "registeredCompanions": [
+        "outputs/sections/chondrocranium.json",
+        "outputs/sections/right-hand.json",
+        "outputs/sections/left-hand.json",
+        "outputs/sections/right-foot.json",
+        "outputs/sections/left-foot.json"
+      ]
+    }
+  },
+  "sections": {
+    "axial-cs23-chondrocranium-and-digital-rays": {
+      "member": "outputs/sections/axial-cs23-chondrocranium-and-digital-rays.json",
+      "sourceMember": "outputs/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.10d",
+      "sourceSha256": "1417e22d7d1011451b2132943507a279f744b6a241d2f2e243f522d5c9730c9c",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.03741
+      ],
+      "wallTriangles": 2698,
+      "lumenTriangles": 7142,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 315660,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 315660,
+          "index_count": 8094,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        },
+        {
+          "first_index": 323754,
+          "index_count": 21426,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0312b64f1bdb133e",
+          "surface_region": 2
+        }
+      ]
+    },
+    "cardiac-path": {
+      "member": "outputs/sections/cardiac-path.json",
+      "sourceMember": "outputs/cardiac-path-registered.10d",
+      "sourceSha256": "b51875592adb258a845c7629679bcb545a574f008569c688cf5a20649123f2c5",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.01503
+      ],
+      "wallTriangles": 16502,
+      "lumenTriangles": 9076,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 522834,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 522834,
+          "index_count": 49506,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        },
+        {
+          "first_index": 572340,
+          "index_count": 27228,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0312b64f1bdb133e",
+          "surface_region": 2
+        }
+      ]
+    },
+    "chondrocranium": {
+      "member": "outputs/sections/chondrocranium.json",
+      "sourceMember": "outputs/chondrocranium-registered.10d",
+      "sourceSha256": "b586db97ad9e1750aae15e9b1aba666aab30b1635dae3c21767e72fd1d922789",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.03081
+      ],
+      "wallTriangles": 566,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 41322,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 41322,
+          "index_count": 1698,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        }
+      ]
+    },
+    "cord-path": {
+      "member": "outputs/sections/cord-path.json",
+      "sourceMember": "outputs/cord-path-registered.10d",
+      "sourceSha256": "acaf8c9848d9aac5b7859e54acec31978d05db4f5cc0ac25d77377e25571ad41",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.00735
+      ],
+      "wallTriangles": 5708,
+      "lumenTriangles": 14,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 583278,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 583278,
+          "index_count": 17124,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        },
+        {
+          "first_index": 600402,
+          "index_count": 42,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0312b64f1bdb133e",
+          "surface_region": 2
+        }
+      ]
+    },
+    "coronal-cs23-four-chamber-heart-and-metanephros": {
+      "member": "outputs/sections/coronal-cs23-four-chamber-heart-and-metanephros.json",
+      "sourceMember": "outputs/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.10d",
+      "sourceSha256": "1417e22d7d1011451b2132943507a279f744b6a241d2f2e243f522d5c9730c9c",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.0042
+      ],
+      "wallTriangles": 5014,
+      "lumenTriangles": 150,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 211383,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 211383,
+          "index_count": 15042,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        },
+        {
+          "first_index": 226425,
+          "index_count": 450,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0312b64f1bdb133e",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-atrioventricular": {
+      "member": "outputs/sections/left-atrioventricular.json",
+      "sourceMember": "outputs/left-atrioventricular-registered.10d",
+      "sourceSha256": "2f77eb30528b5059415568e1a02961cb0c7d85ed357b816c7ebc98fb1baae5b8",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.00483
+      ],
+      "wallTriangles": 8020,
+      "lumenTriangles": 1052,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 111357,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 111357,
+          "index_count": 24060,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        },
+        {
+          "first_index": 135417,
+          "index_count": 3156,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#cs23-septating-four-chamber-pericardial-cardiac-lumen",
+          "semantic_id_hex": "02523bb73fcdfdb4",
+          "surface_region": 2
+        }
+      ]
+    },
+    "left-foot": {
+      "member": "outputs/sections/left-foot.json",
+      "sourceMember": "outputs/left-foot-registered.10d",
+      "sourceSha256": "8c4c643414188a7320b99bb29843eba568c2d9ec7e321c906d34222dac5de1e9",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.01582
+      ],
+      "wallTriangles": 460,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 57984,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 57984,
+          "index_count": 1380,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        }
+      ]
+    },
+    "left-hand": {
+      "member": "outputs/sections/left-hand.json",
+      "sourceMember": "outputs/left-hand-registered.10d",
+      "sourceSha256": "5aa9f729ad2b35bf51b55a2db995a323e27f763b3b7d4b674a7ddc8769fa5163",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.01835
+      ],
+      "wallTriangles": 716,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 22161,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 22161,
+          "index_count": 2148,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        }
+      ]
+    },
+    "metanephroi": {
+      "member": "outputs/sections/metanephroi.json",
+      "sourceMember": "outputs/metanephroi-registered.10d",
+      "sourceSha256": "efd5eaac5d88c6df4d0ee2d4afc7e6f6ed05bbf4030e135a7643cee1b1a16d9c",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        0.00361
+      ],
+      "wallTriangles": 5314,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 54120,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 54120,
+          "index_count": 15942,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        }
+      ]
+    },
+    "midsagittal-cs23-five-vesicle-brain-and-midgut-loop": {
+      "member": "outputs/sections/midsagittal-cs23-five-vesicle-brain-and-midgut-loop.json",
+      "sourceMember": "outputs/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.10d",
+      "sourceSha256": "1417e22d7d1011451b2132943507a279f744b6a241d2f2e243f522d5c9730c9c",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wallTriangles": 4032,
+      "lumenTriangles": 6,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 206502,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 206502,
+          "index_count": 12096,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        },
+        {
+          "first_index": 218598,
+          "index_count": 18,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0312b64f1bdb133e",
+          "surface_region": 2
+        }
+      ]
+    },
+    "neurocoel": {
+      "member": "outputs/sections/neurocoel.json",
+      "sourceMember": "outputs/neurocoel-registered.10d",
+      "sourceSha256": "72c68b79cf03df2101f328d96fbbdbd7d3800be81d04da32355d9f281e18732f",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.03093
+      ],
+      "wallTriangles": 3686,
+      "lumenTriangles": 2246,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 129546,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 129546,
+          "index_count": 11058,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        },
+        {
+          "first_index": 140604,
+          "index_count": 6738,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#cs23-five-vesicle-cerebral-ventricular-neurocoel-lumen",
+          "semantic_id_hex": "0562a18b7e2b767c",
+          "surface_region": 2
+        }
+      ]
+    },
+    "pericardium": {
+      "member": "outputs/sections/pericardium.json",
+      "sourceMember": "outputs/pericardium-registered.10d",
+      "sourceSha256": "224deda0a1e110244522ffa5ac0b95c85b0a48338b7ca1f8c10b2d044a980b00",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.01262
+      ],
+      "wallTriangles": 21336,
+      "lumenTriangles": 17346,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 623187,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 623187,
+          "index_count": 64008,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        },
+        {
+          "first_index": 687195,
+          "index_count": 52038,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#cs23-septating-four-chamber-pericardial-cardiac-lumen",
+          "semantic_id_hex": "02523bb73fcdfdb4",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-atrioventricular": {
+      "member": "outputs/sections/right-atrioventricular.json",
+      "sourceMember": "outputs/right-atrioventricular-registered.10d",
+      "sourceSha256": "f5bfc8c6eb9229a94f61518a2417e4b3eda07013a29b8852f4e2f89201060496",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.00483
+      ],
+      "wallTriangles": 8018,
+      "lumenTriangles": 1058,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 110961,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 110961,
+          "index_count": 24054,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        },
+        {
+          "first_index": 135015,
+          "index_count": 3174,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#cs23-septating-four-chamber-pericardial-cardiac-lumen",
+          "semantic_id_hex": "02523bb73fcdfdb4",
+          "surface_region": 2
+        }
+      ]
+    },
+    "right-foot": {
+      "member": "outputs/sections/right-foot.json",
+      "sourceMember": "outputs/right-foot-registered.10d",
+      "sourceSha256": "d0953a40f69c06758068797cd9e518e35d61abe19cab3b416207d6b51fa34a42",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.01582
+      ],
+      "wallTriangles": 498,
+      "lumenTriangles": 0,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 56895,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 56895,
+          "index_count": 1494,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        }
+      ]
+    },
+    "right-hand": {
+      "member": "outputs/sections/right-hand.json",
+      "sourceMember": "outputs/right-hand-registered.10d",
+      "sourceSha256": "fcbc6ad8828c8749a7ef292d015b48da7f5f1a4d05c5fad7c3b51eaf802349d3",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.01835
+      ],
+      "wallTriangles": 762,
+      "lumenTriangles": 6,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 19380,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 19380,
+          "index_count": 2286,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        },
+        {
+          "first_index": 21666,
+          "index_count": 18,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#unassigned-multiple-compartments",
+          "semantic_id_hex": "0312b64f1bdb133e",
+          "surface_region": 2
+        }
+      ]
+    },
+    "umbilical-coelom": {
+      "member": "outputs/sections/umbilical-coelom.json",
+      "sourceMember": "outputs/umbilical-coelom-registered.10d",
+      "sourceSha256": "ec7642e10b769077f882d4e6626373f9c37ab37d349c367f9a6ba1e8ea192fe7",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.0171
+      ],
+      "wallTriangles": 3974,
+      "lumenTriangles": 6988,
+      "pickGroups": [
+        {
+          "first_index": 0,
+          "index_count": 91908,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 0
+        },
+        {
+          "first_index": 91908,
+          "index_count": 11922,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#embryonic-tissue",
+          "semantic_id_hex": "022d38ab9c322dd6",
+          "surface_region": 1
+        },
+        {
+          "first_index": 103830,
+          "index_count": 20964,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2:r3#cs23-umbilical-coelomic-midgut-herniation-lumen",
+          "semantic_id_hex": "0b403e47c4159aa9",
+          "surface_region": 2
+        }
+      ]
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/selection.json",
+      "sha256": "90d830d14d6b73afc58f45ae1e3b0d4ee7bb7eda26998a2dd865cf9334087cc7",
+      "bytes": 11228
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/strict/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.hmc",
+      "sha256": "d817ef0842b0b25b3f0e4f5739393354e773a4ee3b1578de9ba2fe2fd90b5c7b",
+      "bytes": 75062499
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.10d",
+      "sha256": "1417e22d7d1011451b2132943507a279f744b6a241d2f2e243f522d5c9730c9c",
+      "bytes": 1411968
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.sdfb",
+      "sha256": "33c497df7d3bce6a4976a6a88efc3108c23cffb5ada8135fbb3ea4a302e8d4e8",
+      "bytes": 329536
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.hmc",
+      "sha256": "d817ef0842b0b25b3f0e4f5739393354e773a4ee3b1578de9ba2fe2fd90b5c7b",
+      "bytes": 75062499
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.q42",
+      "sha256": "d635e4aad6edfa616d5cfa935890bc157f7f5d2e47e19105120af1f3dcc59ac4",
+      "bytes": 9457
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/element.q42",
+      "sha256": "ff1d77ae03f2f2925b10dcc10551cba64aa2be9ea8c746003b5051231e0d081e",
+      "bytes": 9457
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/preview/front-view-assumed.png",
+      "sha256": "4c913fcb04b3881d5c5fadf88b2ab91d6e9cc20c73bde613b70c63908ed41f05",
+      "bytes": 133692
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/preview/side-view-assumed.png",
+      "sha256": "aa3a3226340d1411b5d2420231c1a532803e68ea296f59227b5162fad5f7fc77",
+      "bytes": 164873
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "73567f0fcab8ba6551900eef8e8d7bad8668563489c476b41c54f0933a2938c0",
+      "bytes": 125717
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/geometry-qualification.json",
+      "sha256": "b5c7350148bffc7927707c5679babb07e93133cad367daee9d6f5b39ff91bca2",
+      "bytes": 3673
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/target-and-plane-qualification.json",
+      "sha256": "43070a453aad96d3e06c784baed9c0cae838113cf5d8a1c5439aa49c0f494e15",
+      "bytes": 45632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/model-validation.json",
+      "sha256": "ca65d7541222cefca046f05800ec58040d8ff8a8d0f35927369ce01098bea59e",
+      "bytes": 7793
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/parameter-ledger.json",
+      "sha256": "adbc53a89f082fc3d08787102559e3174d0d2a42c604241e8218e6c853431fd9",
+      "bytes": 4631
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/semantic-parity.json",
+      "sha256": "0f35ac4f4648cbffd23de9c34b5b1644fc4c3dcfc58b4b39c6a211ad619564f3",
+      "bytes": 37403
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/source-register.json",
+      "sha256": "cc1f98486c802c2664f037ed27dfccc2ee86b5b6e817a9a0b47e8f44a762e731",
+      "bytes": 31372
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/hmc-member-evidence.json",
+      "sha256": "5e7c0cb5f01c43c9d827e6fd50d8fb5015a78efbe6e4631234ee68829988495e",
+      "bytes": 17595
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/verify-native.json",
+      "sha256": "667191ba4ecba20140e56b51785985e20fff2ab99f28ce75a4fbca9bf2ac7e42",
+      "bytes": 6494
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/preview/review-receipt.json",
+      "sha256": "27cd072cb748c079e4d04922d06d712026dfeaf4d803abd7667d616f537e7143",
+      "bytes": 4047
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/atrioventricular-and-interatrial-passage.json",
+      "sha256": "7f2bbb819a1d45cacfb4b2cf397f9bc1e609a4496a6258120dc01e25203b3f69",
+      "bytes": 10468
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/cs19-morphology.json",
+      "sha256": "07b22a510e99b16f984ddd8420dab27a3f8388ab6d469fb602c7d2cebfaba078",
+      "bytes": 4909
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/cs20-morphology.json",
+      "sha256": "384e621f0fb191c1b91143078d376d95cd9a42a91beaf57f162a773300b4a9df",
+      "bytes": 4911
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/cs21-morphology.json",
+      "sha256": "b5fbe81a3ea03e5c01b38ad2859b6c2ece96f1f7e70d37d020d0f5f8d5574719",
+      "bytes": 4909
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/cs22-morphology.json",
+      "sha256": "0dcdf1ef43d4465ee1ade2c501d806ae7c8a64735876e4ea4313b463f9420af7",
+      "bytes": 4903
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/cs23-morphology.json",
+      "sha256": "b789b60c59b94cc2d1a3f5565437e637250abdabc439b9dfae0d948dcb65a4e4",
+      "bytes": 4906
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/left-atrioventricular-physical-contour.json",
+      "sha256": "744ed9ccc8105b45f8bf744194a45f808219b25299aed874c1f94741be66d80c",
+      "bytes": 2692
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/left-lateral-to-caudal-neurocoel.json",
+      "sha256": "0d79bcc1c75c0c2390bdeccf5cd7ee2abfb66132c59c01d5017393165ad4657c",
+      "bytes": 7252
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/neurocoel-physical-contour.json",
+      "sha256": "f106e265c65f7cf92d0954ca1e0eafb372959816b6023dbf0eeb9256c2c25b95",
+      "bytes": 2628
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/pericardium-physical-contour.json",
+      "sha256": "b07fe96bd3011774af822054615e7dc8d022ec448a2ede3cacdff2f9dcea090f",
+      "bytes": 2768
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/right-atrioventricular-physical-contour.json",
+      "sha256": "9ed257ba28cd95fdb29a6791ebecc3411f0d06c6b9d40d73addf613c9c5a2e47",
+      "bytes": 2697
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/right-lateral-to-caudal-neurocoel.json",
+      "sha256": "d9898ac9bebd80b72bdbd2dd7c6c075b598987096dc9062fb94d1b6c06d79ccd",
+      "bytes": 8933
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/trunk-through-umbilical-ostium.json",
+      "sha256": "471d4bab850e3c6ace25c28453ea5881cff060491ad54780485dcb16a6d2ce46",
+      "bytes": 5650
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/review/umbilical-coelom-physical-contour.json",
+      "sha256": "adeba8466847eddd997dc2f5185412f22a8d687366c08ffaaa35b2b653d41614",
+      "bytes": 2945
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-81/evidence/packages/human-embryo-cs14-to-cs23-neural-tube-pharyngeal-arches-and-chondrocranium-limbs-r2/human-embryo-cs14-to-cs23-neural-tube-pharyngeal-arches-and-chondrocranium-limbs.10d",
+      "sha256": "aa9e863fc34a6e14e7d91808e30210a0ae1dde6e7d4e49ca1614c7862b553cf4",
+      "bytes": 505472
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-81/evidence/packages/human-embryo-cs14-to-cs23-neural-tube-pharyngeal-arches-and-chondrocranium-limbs-r2/human-embryo-cs14-to-cs23-neural-tube-pharyngeal-arches-and-chondrocranium-limbs.hmc",
+      "sha256": "bf8c81f09cdd0006d082579517c1ef607874818c74dbb3a180ab27471c04cf19",
+      "bytes": 66587709
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-81/evidence/packages/human-embryo-cs14-to-cs23-neural-tube-pharyngeal-arches-and-chondrocranium-limbs-r2/human-embryo-cs14-to-cs23-neural-tube-pharyngeal-arches-and-chondrocranium-limbs.sdfb",
+      "sha256": "be32e253626eff61186abab54ef2b979cb6fa467b63cec66df4f0f746414add6",
+      "bytes": 397504
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-81/evidence/packages/human-embryo-cs14-to-cs23-neural-tube-pharyngeal-arches-and-chondrocranium-limbs-r2/element.q42",
+      "sha256": "6faf24857804b425221fda8be7e32c5d150555f20d07709ddbc3f38a431dd6d2",
+      "bytes": 17569
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-81/evidence/packages/human-embryo-cs14-to-cs23-neural-tube-pharyngeal-arches-and-chondrocranium-limbs-r2/human-embryo-cs14-to-cs23-neural-tube-pharyngeal-arches-and-chondrocranium-limbs.q42",
+      "sha256": "39a351e1d7b8bef5ff5d0d1c7439fd75118f810ba5c9e322a721aa930ada7f12",
+      "bytes": 17569
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/coordinator.json",
+      "sha256": "e9ba96b152563bf142110ae1b760197ccdeb86c992581f19a3a8f900db761590",
+      "bytes": 11294
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/evidence-1.json",
+      "sha256": "3c62e28b1ae9ed77ffc6576479da9bfd52f0ecb7bf1e43b3024732142fc59a76",
+      "bytes": 6804
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/evidence-10.json",
+      "sha256": "9bde7dc9facf5892f75d4985dd41ee0b5628cf3f0202c40f0537c9553ee44133",
+      "bytes": 66215
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/evidence-11.json",
+      "sha256": "8b452e8d748e254ba8d1115fa270bf6767bc691d4273feac796971be239bdbdf",
+      "bytes": 65222
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/evidence-2.json",
+      "sha256": "6bae39309718d73cbb147a054ebf8019a8767c814335103a27d98e0e2f20bc16",
+      "bytes": 74518
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/evidence-3.json",
+      "sha256": "c9536adf0fadb5608e67d2fbf38624200fcd1a6076bcb4714666e1dc2245796b",
+      "bytes": 75116
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/evidence-4.json",
+      "sha256": "ba46c900d9de76c057a9d045640076af17591d3c4aea7b3f8fe7c6677874effd",
+      "bytes": 2232
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/evidence-5.json",
+      "sha256": "7f674dc72b034986072153d03a5bb638f2ec03b39801a09dfc12b8a0fdd69b8c",
+      "bytes": 66844
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/evidence-6.json",
+      "sha256": "4eb1f9f858c437f966005bfb67a7f145f6d6f2e41e5d715c2627608a8757bcf8",
+      "bytes": 8766
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/evidence-7.json",
+      "sha256": "c9536adf0fadb5608e67d2fbf38624200fcd1a6076bcb4714666e1dc2245796b",
+      "bytes": 75116
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/evidence-8.json",
+      "sha256": "5a7ded1eb5f13e95321f860a9b6097e471509ad095711e602fb16d332f3ab5ee",
+      "bytes": 312473
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/evidence-9.json",
+      "sha256": "7f674dc72b034986072153d03a5bb638f2ec03b39801a09dfc12b8a0fdd69b8c",
+      "bytes": 66844
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/independent.json",
+      "sha256": "5c732e54946b741e7fa5dd712aba29470458a633b25a3b42ab0e2dbd605d478b",
+      "bytes": 885511
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-69/evidence/receipts/EMBRYO-19-23/producer.json",
+      "sha256": "df1790c4a43c2b00e4bcc110c34cfc1b3226c32648860f94c74849ab36e0a36e",
+      "bytes": 599440
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-72/evidence/receipts/EMBRYO-19-23/producer.json",
+      "sha256": "5bd6ad5dd729a91a7ece249a50f2f01c4bf3ad9306501101aa789406013869eb",
+      "bytes": 193706
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-72/evidence/receipts/EMBRYO-19-23/independent.json",
+      "sha256": "3bb7ef1973d78698481e45474e183669de088bd2c4ccbeacf114c5326269801b",
+      "bytes": 13431
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-72/evidence/receipts/EMBRYO-19-23/coordinator.json",
+      "sha256": "edbe2477b61eae44c07e2fe169f637c810caa71d17a0cc4d168e56cfd524c667",
+      "bytes": 6626
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-75/evidence/receipts/EMBRYO-19-23/promotion-producer.json",
+      "sha256": "fe5bcab76c416d2a06281975902f18080d18c95b686d41ef71c629e4b85d91bf",
+      "bytes": 221021
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-75/evidence/receipts/EMBRYO-19-23/promotion-independent.json",
+      "sha256": "e875873e75d52dd28e7dca905bf011556fa2b8944a7e0b6242a4be17cb81b762",
+      "bytes": 36859
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-75/evidence/receipts/EMBRYO-19-23/promotion-coordinator.json",
+      "sha256": "1a18c0c8e39003ccb12bd9b7df04be6be0756ed11299ac8cde9ee03f700f40c5",
+      "bytes": 7241
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/evidence/receipts/EMBRYO-19-23/promotion-producer.json",
+      "sha256": "54c41175c3e357d75b61a83742d911bc53c7c2c3e797bb058e4c1107d7dd2f8b",
+      "bytes": 278981
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/evidence/receipts/EMBRYO-19-23/promotion-independent.json",
+      "sha256": "210a0b4dba4b085a519c19b80c72c8043a30e68ec3ea8c9d8b21ab65c6e3a2de",
+      "bytes": 63335
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-78/evidence/receipts/EMBRYO-19-23/promotion-coordinator.json",
+      "sha256": "3450e45818aa6e299dcc3eed05104ab33c977edd5314af642530d4e010e9df28",
+      "bytes": 8180
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-81-dispatch/provisional-active.json",
+      "sha256": "68c93070e741d2d03fb9846065830bb080943192c9a8c7ba64429d7112fe4d0b",
+      "bytes": 1126226
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-neurocoel/export/neurocoel-registered.10d",
+      "sha256": "72c68b79cf03df2101f328d96fbbdbd7d3800be81d04da32355d9f281e18732f",
+      "bytes": 621376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-neurocoel/export/neurocoel-registered.sdfb",
+      "sha256": "c083d86db88eb57edfad22c367b9fb881ea1ff0df7ad6badc1aee6358ddc5dc5",
+      "bytes": 508096
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-neurocoel/export/sections/neurocoel.json",
+      "sha256": "165f4362af4977079f2e7dba008ed54f616249b6cd79be41dfacc8b836710a75",
+      "bytes": 1447
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-s/field-left-atrioventricular/export/left-atrioventricular-registered.10d",
+      "sha256": "2f77eb30528b5059415568e1a02961cb0c7d85ed357b816c7ebc98fb1baae5b8",
+      "bytes": 278784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-s/field-left-atrioventricular/export/left-atrioventricular-registered.sdfb",
+      "sha256": "92ec1ae3a01c6f4da16751decef1e84324f5d5c70b2fd1e2a24271be415082ca",
+      "bytes": 225856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-s/field-left-atrioventricular/export/sections/left-atrioventricular.json",
+      "sha256": "c387c85317457fb20ffff5e5d55bd9d06f7abf7c7dd1649d163eb6257242e4e5",
+      "bytes": 1446
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-s/field-right-atrioventricular/export/right-atrioventricular-registered.10d",
+      "sha256": "f5bfc8c6eb9229a94f61518a2417e4b3eda07013a29b8852f4e2f89201060496",
+      "bytes": 278784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-s/field-right-atrioventricular/export/right-atrioventricular-registered.sdfb",
+      "sha256": "ab96b5e5d220e19b6eafeed4c5f4000fe5f71721f2242b679b4dbddda5d89764",
+      "bytes": 225856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-s/field-right-atrioventricular/export/sections/right-atrioventricular.json",
+      "sha256": "c5c5b08af82625d11e110fa4527c7914cf5766a87fd9a71d3ca7308a34591eeb",
+      "bytes": 1446
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-pericardium/export/pericardium-registered.10d",
+      "sha256": "224deda0a1e110244522ffa5ac0b95c85b0a48338b7ca1f8c10b2d044a980b00",
+      "bytes": 1301952
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-pericardium/export/pericardium-registered.sdfb",
+      "sha256": "3ec10ec75ae90ed3e8f5caf2fae1d1d616ae40603d313cfe38b17b4a9c605727",
+      "bytes": 1134784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-pericardium/export/sections/pericardium.json",
+      "sha256": "5a018d0dcfa822038a77c6c16fe61584cc9946cfaa940eab9028e568b320df22",
+      "bytes": 1451
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-umbilical-coelom/export/umbilical-coelom-registered.10d",
+      "sha256": "ec7642e10b769077f882d4e6626373f9c37ab37d349c367f9a6ba1e8ea192fe7",
+      "bytes": 310848
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-umbilical-coelom/export/umbilical-coelom-registered.sdfb",
+      "sha256": "3d50cd06dc4c99b134e3ffa8a230b8fb795956839a677f55a4214153416705bd",
+      "bytes": 235072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/native-r/field-umbilical-coelom/export/sections/umbilical-coelom.json",
+      "sha256": "6864f266ba37e4c8f885ecf3cd1bb2e9f2eb71d4723db808295869bf245bfe88",
+      "bytes": 1438
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/handoff.py",
+      "sha256": "a0eb343f71733c488c84643adf17910d97a0bd10b58388edbefe9a2028bea352",
+      "bytes": 10365
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/source.vibe",
+      "sha256": "e4bb979a169a7e7bf6d8108a65943ac52707f846507c054b5e852453303b970f",
+      "bytes": 913954
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/repack.vibe",
+      "sha256": "9b8e6b2750ef344d74f8a8438fb6ba37ad535758916684ce3b737ed7583930b2",
+      "bytes": 10679
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/cardiac-path-registered.10d",
+      "sha256": "b51875592adb258a845c7629679bcb545a574f008569c688cf5a20649123f2c5",
+      "bytes": 1503232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/cardiac-path-registered.sdfb",
+      "sha256": "44e6e038c72237ad89f5032c8cf19724d85b22c9e5acfd8c7f804efc47b0b05f",
+      "bytes": 1435456
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/chondrocranium-registered.10d",
+      "sha256": "b586db97ad9e1750aae15e9b1aba666aab30b1635dae3c21767e72fd1d922789",
+      "bytes": 137856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/chondrocranium-registered.sdfb",
+      "sha256": "59e6a00981a1cf00fd811b1855761fa4a20dc59f354e977b3591e0c64bb80f7f",
+      "bytes": 101440
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/cord-path-registered.10d",
+      "sha256": "acaf8c9848d9aac5b7859e54acec31978d05db4f5cc0ac25d77377e25571ad41",
+      "bytes": 757184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/cord-path-registered.sdfb",
+      "sha256": "cc7875577845a8e8fc3e3c8e01e7b0d24bd7887fc6835148d8a56e59d9eae9e0",
+      "bytes": 442432
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/element.n3",
+      "sha256": "f78c5302f23c93014f5600e351f70e67ac2c1ad788d221971b87c6cf993acc37",
+      "bytes": 34804
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/element.q42",
+      "sha256": "ff1d77ae03f2f2925b10dcc10551cba64aa2be9ea8c746003b5051231e0d081e",
+      "bytes": 9457
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/element.shacl.ttl",
+      "sha256": "ce093949c0e367440f1fd5067b87636619e7edda11c5dcc2bab75d5f7d2ad608",
+      "bytes": 653
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/element.shex",
+      "sha256": "b2aa9b95f8c51fda7101574f85efb9ad20c69421b7a7331ce1e7fd818416ea2a",
+      "bytes": 210
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/human-embryo-cs19-to-cs23-five-vesicle-brain-chondrocranium-four-chamber-heart-physiological-midgut-herniation-metanephros-and-separated-digit-rays-skl2.q42",
+      "sha256": "d635e4aad6edfa616d5cfa935890bc157f7f5d2e47e19105120af1f3dcc59ac4",
+      "bytes": 9457
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/left-atrioventricular-registered.10d",
+      "sha256": "2f77eb30528b5059415568e1a02961cb0c7d85ed357b816c7ebc98fb1baae5b8",
+      "bytes": 278784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/left-atrioventricular-registered.sdfb",
+      "sha256": "92ec1ae3a01c6f4da16751decef1e84324f5d5c70b2fd1e2a24271be415082ca",
+      "bytes": 225856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/left-foot-registered.10d",
+      "sha256": "8c4c643414188a7320b99bb29843eba568c2d9ec7e321c906d34222dac5de1e9",
+      "bytes": 451584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/left-foot-registered.sdfb",
+      "sha256": "cc1e03193115cc325381d31030663cd7c2173bd5a45bf285c57a6ed151e28a89",
+      "bytes": 413632
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/left-hand-registered.10d",
+      "sha256": "5aa9f729ad2b35bf51b55a2db995a323e27f763b3b7d4b674a7ddc8769fa5163",
+      "bytes": 403200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/left-hand-registered.sdfb",
+      "sha256": "520987210a83d2c28c0df13d160949977b3b0cb07f76050e06c21c6db568b32e",
+      "bytes": 365248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/manifest.q42.yaml",
+      "sha256": "13731080c58d139814c730f0c912136a47c7064ae88293fc1da44346a398b430",
+      "bytes": 1199
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/metanephroi-registered.10d",
+      "sha256": "efd5eaac5d88c6df4d0ee2d4afc7e6f6ed05bbf4030e135a7643cee1b1a16d9c",
+      "bytes": 297408
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/metanephroi-registered.sdfb",
+      "sha256": "56b64c8e93e410f9b141b87b6826b9deae2fe9076d05980c3c03f52e7f4b1bbb",
+      "bytes": 221248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/neurocoel-registered.10d",
+      "sha256": "72c68b79cf03df2101f328d96fbbdbd7d3800be81d04da32355d9f281e18732f",
+      "bytes": 621376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/neurocoel-registered.sdfb",
+      "sha256": "c083d86db88eb57edfad22c367b9fb881ea1ff0df7ad6badc1aee6358ddc5dc5",
+      "bytes": 508096
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/partonomy-rules.n3",
+      "sha256": "ed3b05d54828088320e9ee93757122ec8856b93592e543c52e449f521b7cb802",
+      "bytes": 387
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/pericardium-registered.10d",
+      "sha256": "224deda0a1e110244522ffa5ac0b95c85b0a48338b7ca1f8c10b2d044a980b00",
+      "bytes": 1301952
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/pericardium-registered.sdfb",
+      "sha256": "3ec10ec75ae90ed3e8f5caf2fae1d1d616ae40603d313cfe38b17b4a9c605727",
+      "bytes": 1134784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/right-atrioventricular-registered.10d",
+      "sha256": "f5bfc8c6eb9229a94f61518a2417e4b3eda07013a29b8852f4e2f89201060496",
+      "bytes": 278784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/right-atrioventricular-registered.sdfb",
+      "sha256": "ab96b5e5d220e19b6eafeed4c5f4000fe5f71721f2242b679b4dbddda5d89764",
+      "bytes": 225856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/right-foot-registered.10d",
+      "sha256": "d0953a40f69c06758068797cd9e518e35d61abe19cab3b416207d6b51fa34a42",
+      "bytes": 505728
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/right-foot-registered.sdfb",
+      "sha256": "1ab8351ae0e0c1516bf76cec5ca277aa1128b8d4892582fde5005b8474e15df1",
+      "bytes": 467776
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/right-hand-registered.10d",
+      "sha256": "fcbc6ad8828c8749a7ef292d015b48da7f5f1a4d05c5fad7c3b51eaf802349d3",
+      "bytes": 429696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/right-hand-registered.sdfb",
+      "sha256": "6d50b5b5b241df50f1907f8df68159a6ebedac3d8fb86804016dd274cfb21c05",
+      "bytes": 391744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/semantic-parity.json",
+      "sha256": "0f35ac4f4648cbffd23de9c34b5b1644fc4c3dcfc58b4b39c6a211ad619564f3",
+      "bytes": 37403
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/source-register.json",
+      "sha256": "cc1f98486c802c2664f037ed27dfccc2ee86b5b6e817a9a0b47e8f44a762e731",
+      "bytes": 31372
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/species.md",
+      "sha256": "0582618c40b4c520c85d26d4e95ae758f979e11bf57e9bfe44a4d854def9f8cc",
+      "bytes": 1743
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/umbilical-coelom-registered.10d",
+      "sha256": "ec7642e10b769077f882d4e6626373f9c37ab37d349c367f9a6ba1e8ea192fe7",
+      "bytes": 310848
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/umbilical-coelom-registered.sdfb",
+      "sha256": "3d50cd06dc4c99b134e3ffa8a230b8fb795956839a677f55a4214153416705bd",
+      "bytes": 235072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/author.py",
+      "sha256": "564b7355d21fbd49af0a3aa350d80e1feb5de666f069c45da97e8d86b6a8847b",
+      "bytes": 30492
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/cardiac-path.vibe",
+      "sha256": "bc0d5aab417fb26203d1fecb8b578297da375ce7aa88632cd267c4e8fdf45e2f",
+      "bytes": 62287
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/chondrocranium.vibe",
+      "sha256": "42d4d56685eaf5b67dc93053a069ac6c999b39da3dd6fb49e7f96779d02829b6",
+      "bytes": 851857
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/complete.py",
+      "sha256": "94d6546def86b73bdf4a9275fb3c90edb20f6dfdca1702ac65b19715aaf674d2",
+      "bytes": 6838
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/cord-path.vibe",
+      "sha256": "8a04c6a121b7c2188b62d811028839bc254040641c432bf7e10fe6c39f64e2ac",
+      "bytes": 899358
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/cs19.vibe",
+      "sha256": "49543ca4063d935083c6ccfb974ae36a56ca0ce812a22d84f6c6e8ec16d09695",
+      "bytes": 939212
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/cs20.vibe",
+      "sha256": "c8dfd69e511a0b83d6190027fa4d87391ef3d5a2516e354d418b5b05f07d796e",
+      "bytes": 938299
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/cs21.vibe",
+      "sha256": "61ed58d0e86f549c0927f42834412aa98d6b4b45f3f1d970808a453e18a59028",
+      "bytes": 933282
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/cs22.vibe",
+      "sha256": "b8275721771031e6765e60b7ee8a1acdb1108a652ec5da8c4842200cec774e1b",
+      "bytes": 937491
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/cs23.vibe",
+      "sha256": "db2956a87d05769107c124111ac9bc6b3ccde43418d9951d819c63adf2bfdb32",
+      "bytes": 904629
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/handoff.py",
+      "sha256": "a0eb343f71733c488c84643adf17910d97a0bd10b58388edbefe9a2028bea352",
+      "bytes": 10365
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/left-atrioventricular.vibe",
+      "sha256": "078c55f2f420afc0279fd047ef54d71b69a74e449c2419222c7535fe40a3e7d6",
+      "bytes": 35340
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/left-foot.vibe",
+      "sha256": "07ac8595d366e9c9599722542b02b7813cf2ac0ffc3259bf0fce8647f32f3702",
+      "bytes": 898945
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/left-hand.vibe",
+      "sha256": "56a87ca8fd70c1a2535c8c3e553628e36fb3fba114a2b70ed04d741c1115f654",
+      "bytes": 898942
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/metanephroi.vibe",
+      "sha256": "3d265b7d77ce5c80b744022d5a19c199ae962c484f281aaf9eb6308c1fc3fa5b",
+      "bytes": 852199
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/native_cap_audit.py",
+      "sha256": "2efdfcefa74c8369a3aa6c0b32040edf187d2e2041460c1abcde9e8121d20556",
+      "bytes": 12376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/neurocoel.vibe",
+      "sha256": "2f720a2ba7aa860a9a3f759d218649e26c485bdf7541958eeab4f0c72d72f2da",
+      "bytes": 109663
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/pericardium.vibe",
+      "sha256": "914531034e268a40213a219e3a78def574f31be5bb31fbb95f70cb5490e429cb",
+      "bytes": 122799
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/physical.py",
+      "sha256": "adeef57ba8055f5926cb1234e50464746fee89fb499c02ac41dc745d01971db3",
+      "bytes": 7031
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/right-atrioventricular.vibe",
+      "sha256": "b7190461f19b233ff4419eb2e1ada9798ec9bd093912b175dd5d87ccb88bbcf1",
+      "bytes": 35647
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/right-foot.vibe",
+      "sha256": "53a0690672a4d3fbbfe09e7893a922b4d3b7a31aa9897cabb05a6febab23040d",
+      "bytes": 898951
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/right-hand.vibe",
+      "sha256": "0a6a6bbfcb270c675bfebd6675b4cc9764be9b2da3589fdeffa71960e787bb3f",
+      "bytes": 898948
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/semantics.py",
+      "sha256": "2f9f645843fd4673441f16dd76555ae350381565f7985a2c2974d02f55c17bf4",
+      "bytes": 12017
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/umbilical-coelom.vibe",
+      "sha256": "2ca455034c7482a569d685f7bb0160b1e16dd9e4d8242f2520070b20b4366ece",
+      "bytes": 56329
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/authoring/whole.vibe",
+      "sha256": "e4bb979a169a7e7bf6d8108a65943ac52707f846507c054b5e852453303b970f",
+      "bytes": 913954
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/rights/authorship.n3",
+      "sha256": "2c5952514c6ed508c1b49c34276b07637623b5c9f85dd96af53b838d949e0a9f",
+      "bytes": 650
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/axial-cs23-chondrocranium-and-digital-rays.json",
+      "sha256": "fabcae5bc90abc55733a5e97231747ea220493fa972dec1d7db53e255ca49fe4",
+      "bytes": 1426
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/cardiac-path.json",
+      "sha256": "f0dd8d64578093ef80a5d0ae5de9443d39d50aba9a010dad4ad4f76f9b3ef4d8",
+      "bytes": 1429
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/chondrocranium.json",
+      "sha256": "5ea69b4efe0d49bf3581b9eb345b2b4cca15081ad36acf087330b2d2ad4368a3",
+      "bytes": 1052
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/cord-path.json",
+      "sha256": "763492bcc0a7f7de4cd8f2a4eae62e68e59f3616f518c0e6d1c4c45335e79ef7",
+      "bytes": 1423
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/coronal-cs23-four-chamber-heart-and-metanephros.json",
+      "sha256": "0194b0afde265e7338db3bff8a076592c964d22139880f1ee06f15d9eac0c054",
+      "bytes": 1422
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/left-atrioventricular.json",
+      "sha256": "c387c85317457fb20ffff5e5d55bd9d06f7abf7c7dd1649d163eb6257242e4e5",
+      "bytes": 1446
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/left-foot.json",
+      "sha256": "522f89368005058a58ed8308c53c2c2588448924e350fd4b4a57e9863e042547",
+      "bytes": 1053
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/left-hand.json",
+      "sha256": "2dd29f5a0a611f8329f243abe10fc66e98c3a3cbfc6e2dcb24104bab4ed40002",
+      "bytes": 1051
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/metanephroi.json",
+      "sha256": "3a13392436a79c5e718a887421e993841d59a47a2c24a69c16ffcaac98e5df21",
+      "bytes": 1054
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/midsagittal-cs23-five-vesicle-brain-and-midgut-loop.json",
+      "sha256": "b0153aea9b385a7f76b7fa79b2086e72910590b74eb2cad543a4460ffca21fad",
+      "bytes": 1415
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/neurocoel.json",
+      "sha256": "165f4362af4977079f2e7dba008ed54f616249b6cd79be41dfacc8b836710a75",
+      "bytes": 1447
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/pericardium.json",
+      "sha256": "5a018d0dcfa822038a77c6c16fe61584cc9946cfaa940eab9028e568b320df22",
+      "bytes": 1451
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/right-atrioventricular.json",
+      "sha256": "c5c5b08af82625d11e110fa4527c7914cf5766a87fd9a71d3ca7308a34591eeb",
+      "bytes": 1446
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/right-foot.json",
+      "sha256": "d0d9d60b9976e739b9277f0b38e956a8a49a11521600ba3f6b2963011cbd61db",
+      "bytes": 1052
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/right-hand.json",
+      "sha256": "6fbc693bd427aa53224d56b1cbfd697777d87cc6a8131c1cc612d25d883a6d43",
+      "bytes": 1413
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/sections/umbilical-coelom.json",
+      "sha256": "6864f266ba37e4c8f885ecf3cd1bb2e9f2eb71d4723db808295869bf245bfe88",
+      "bytes": 1438
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/body-inner.10d",
+      "sha256": "8f98a2ab1be72f87fedc3441def33f604512ecd23ac22351692c60c3c148a166",
+      "bytes": 68736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/body.10d",
+      "sha256": "ce2758fb521b848bc0498f548e28e4856d726822d030bfdf4f1d0aedb289109f",
+      "bytes": 173696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/bowel.10d",
+      "sha256": "9ebf62b7db87fbad8bee2a78a329a3f2f8701dbab6cd92c052780edc12f51bad",
+      "bytes": 76864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/cartilage.10d",
+      "sha256": "e9cbf1223378c5aa80b3f9dd9cb2477d8e5853cacfc944c9bda4f6de543361e6",
+      "bytes": 35200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/connected-blood.10d",
+      "sha256": "3724cfc2d99df41a20c4d5e8434761fc8cab7da38bb5cb6d6455afe6ddb4d57f",
+      "bytes": 32896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/core.10d",
+      "sha256": "b888a2531b8817994ff18379d43888373e5fe735618cda064a989ea165f33927",
+      "bytes": 1065344
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/left-foot.10d",
+      "sha256": "ac1e3909181889c68524b8ccb02bc8965afecc1ae045246c3a249998c02680e3",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/left-hand.10d",
+      "sha256": "7a7a2b177b0e93ab35b2cefe96b3a3de494299302e70669956448b01fb3d377f",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/metanephros-l.10d",
+      "sha256": "217fb4bbb3234e0b8e7b50a971f141160d120c6ec2c4ea6a8b766b21c801de5a",
+      "bytes": 16576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/metanephros-r.10d",
+      "sha256": "5c0fefbcafc955d11feba6e4627ffc65d1fb142626dac4aa5221fc7cc09ab5ce",
+      "bytes": 16576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/myocardium.10d",
+      "sha256": "177f04d01c5a031a9af7bf0565bda5a4d2caaa8fea6c1f6c7de706099d3fa624",
+      "bytes": 15808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/neurocoel.10d",
+      "sha256": "7064444c002b195f666616da320ff3e9b63257ef4a02bac77a67881fcda9dafd",
+      "bytes": 112064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/pericardium.10d",
+      "sha256": "81c17a893942559a9276a7f4789c64d0e5768058b47fd40ce1fd54e4abfc591a",
+      "bytes": 132160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/right-foot.10d",
+      "sha256": "d4cba5900c184fff6a2ef0bb96cca02db5b24a4cf7d4d2e3ec798badce862826",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs19/right-hand.10d",
+      "sha256": "4f3d5cdd07bde20e2db8bda2ce5015ec06b8504e19c5f59704d5760834e18ee3",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/body-inner.10d",
+      "sha256": "0838fe32d3b59b837ae60166e9c3edaf4c2089506d5744d3e089466e661f66d5",
+      "bytes": 68736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/body.10d",
+      "sha256": "3a3d238819953a5335b82907b1bdf526df7ddf62e27ab6c53eb20feab22eb5a1",
+      "bytes": 173696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/bowel.10d",
+      "sha256": "13c3861f9fd0f957e60a1244158d14a40fa7c0cf30fbb3fb6a50e725b3073f49",
+      "bytes": 76864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/cartilage.10d",
+      "sha256": "ccac72a187ee346d0ecb56a0dd764e9c4a6d0115ab0c73898eb3a67984b26531",
+      "bytes": 35200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/connected-blood.10d",
+      "sha256": "53a130ab54032983aa53f96aaa1a8fdf60488bc5aeaa41557d22fe171fbcd4f8",
+      "bytes": 32768
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/core.10d",
+      "sha256": "3ae6416b54073d515ad0db5535e028b84dacc67fd7be3903461b46449572564d",
+      "bytes": 1065216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/left-foot.10d",
+      "sha256": "b62908a0537d3d9d8b6eeef5751bcef32d265600dd80227467db0fc478194f22",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/left-hand.10d",
+      "sha256": "f4bd4b10287cc8886b665891865ad066a83faf58470ad51bdbf2ce158179f837",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/metanephros-l.10d",
+      "sha256": "5d3fdc595e34dafbe29e26f2854be7f117d12c46ca485769e351a70b4ad2d8b7",
+      "bytes": 16576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/metanephros-r.10d",
+      "sha256": "f4c21184e0df8c31a462a93c42ca9714c22011e3cc25f728c9daa61bb5d29a75",
+      "bytes": 16576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/myocardium.10d",
+      "sha256": "c23a912fd8259f6585393ac9f1531c29cc6f587600c9821dfaee5cb0d0b9fc78",
+      "bytes": 15808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/neurocoel.10d",
+      "sha256": "b0ce4987bf31ed7ebe6b4d95865e2b13774ecb660507eb8d8fc2058a4037e68d",
+      "bytes": 112064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/pericardium.10d",
+      "sha256": "bfb043313bfa54fbb1ecd041085704c068fefe48cad8ed7ca7c643b9253a152c",
+      "bytes": 132160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/right-foot.10d",
+      "sha256": "6a2fa4072e7db0fb6a84988dc29e979dd3ab6f9a521a40c710a83153aef42ca9",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs20/right-hand.10d",
+      "sha256": "433206bff8fdf6a56e08fd3098d89d3670f7bfbc34738ff0802a95444763e4cc",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/body-inner.10d",
+      "sha256": "60b48ad5c8c649b1e0bcc3402fe83be19c6182abaa56097a606e14081f854f99",
+      "bytes": 68992
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/body.10d",
+      "sha256": "7767c72d2a2eb669cb7655c0096d514df20e06393983fc059a365b33c4c36dc2",
+      "bytes": 173696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/bowel.10d",
+      "sha256": "c1155bd92e2c87365b3a2a49c49843492bd06ce51b734f3529c7f718d951a747",
+      "bytes": 76864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/cartilage.10d",
+      "sha256": "7336e1c3fdbfd74d6ea8292a7de9d7f9729c965eb70891f0c523b062ca66d33b",
+      "bytes": 35200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/connected-blood.10d",
+      "sha256": "d1f59ce303eabf7b7459c3b5f3f6c97c83528d4fb9d2d2b60b6daee384c41f28",
+      "bytes": 32768
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/core.10d",
+      "sha256": "9809cd6b4b9278c1b0aaa61804051655b593c64d85baee6fe62b7b2e8ee98df7",
+      "bytes": 1065216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/left-foot.10d",
+      "sha256": "e8b0dd10c3047e0985581893b2757845a2d835a7122c3a929943a577f344644f",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/left-hand.10d",
+      "sha256": "defb1a5bad1483ff8a2c0f956b35d0d593c4266f947fec06b1db00027dcbc440",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/metanephros-l.10d",
+      "sha256": "17483b4e4e125a7521ab6999af04c09349ada4b1b72efec7d974a25d19ef24c2",
+      "bytes": 16576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/metanephros-r.10d",
+      "sha256": "ca8207f9e333db5eacbf2fba6be4048f15473a14e3121dd8508652153df8fff2",
+      "bytes": 16576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/myocardium.10d",
+      "sha256": "de2ee440ef4d6ba804c62ca285ea1b56a8b2a65626d190d9c55389bc513e3841",
+      "bytes": 15808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/neurocoel.10d",
+      "sha256": "7effa557d8358d08a083227cf3ce2d40d6f367e75e042490dd550b53bd98cecd",
+      "bytes": 112064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/pericardium.10d",
+      "sha256": "b18d64ad4ad0254fdadb989bae61b79655dd36bc3d41cbed8ca0b13c42c49e52",
+      "bytes": 132160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/right-foot.10d",
+      "sha256": "f003e096cc15bd9c1cafb00bcfcff69daaa91fd59099ffe0acc5d8dbf3fdba4e",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs21/right-hand.10d",
+      "sha256": "4cab6df639fbd232cac5874bc23558e426b905e513cd121d644d8f7a1ee371f9",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/body-inner.10d",
+      "sha256": "017a990dd6a6ed06bf2829f532fe4f9649449fa983b4ae145daf1e6f8eeb5c6b",
+      "bytes": 69248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/body.10d",
+      "sha256": "55effedd4ef6647df8d637dc5540ea56d0d4782ed75398b74b1a3f6e1bbc270e",
+      "bytes": 173696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/bowel.10d",
+      "sha256": "b2d8fdfb1a367df67eec7e158c8118b0c4e14fe03c9235238e337a312437e2c5",
+      "bytes": 76864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/cartilage.10d",
+      "sha256": "5c3048a010d33cee2eee873e2c633a75e0be824c8e55efda406c561ca3f3598a",
+      "bytes": 35200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/connected-blood.10d",
+      "sha256": "305673f7e91ac59f8ce67caac9721f85a18b8a878131453e0adb55cecd377fc3",
+      "bytes": 32768
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/core.10d",
+      "sha256": "2080722b9db246baf3cec22147cb3ebb440321a9b211daeff29082bfab11704c",
+      "bytes": 1065216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/left-foot.10d",
+      "sha256": "7d17703f3c1773456c4d09c74925716ec76a1458849381766e3ef29ef40a1cd5",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/left-hand.10d",
+      "sha256": "258c73b6d7db7bcb02ad3774ec77d145250dc51b8aa68076a5f394758ff296fd",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/metanephros-l.10d",
+      "sha256": "ea39ea72fabf34080523e81f5ea9be8de6a9d6148091cc161ea7647379b8e390",
+      "bytes": 16576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/metanephros-r.10d",
+      "sha256": "12cd2179141fcf6ffb4cfd25ca9dec17fd1dee836e03a40944d7c1641f0fec47",
+      "bytes": 16576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/myocardium.10d",
+      "sha256": "8e570a8125867b4f85931033c205475a948eb4a4b0b136a90f8d12685cb409ae",
+      "bytes": 15808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/neurocoel.10d",
+      "sha256": "1a08efb71c0dea46a1f886dddff2e4982d5f04761e2ddf577b0c5e3bd91b00b1",
+      "bytes": 112064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/pericardium.10d",
+      "sha256": "f3477b9398149e74afc71e6560dd3f85e6ec83da1fdfc44f58c7fc3a32d8429b",
+      "bytes": 132160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/right-foot.10d",
+      "sha256": "171c17345bbea37c9470ab506d3463af1496be0ea34c1336e65d1d6c7c9aeea5",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs22/right-hand.10d",
+      "sha256": "50dbc6fb62952354f36f6560d98f6854f7bdf7d526579b983428233d31d0b60e",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/body-inner.10d",
+      "sha256": "63971000dd4bc426dcad4133764adf41bac3f08fd5887ab459019fbaa8640bf0",
+      "bytes": 68992
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/body.10d",
+      "sha256": "ae984172dbce609e6b7a33cfc9604d49257e1ff438bc917699ea091e25df51f0",
+      "bytes": 173952
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/bowel.10d",
+      "sha256": "2bd609b4b4aca0f33fc2710a1a96bc396530f2386c1bd2928e23040f533c7cc0",
+      "bytes": 76864
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/cartilage.10d",
+      "sha256": "414443e99204869dfae3ad6753aaeb872298a855c5bc40244f508b45bb729f73",
+      "bytes": 35200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/connected-blood.10d",
+      "sha256": "dafc993560153416ac9a157441e9186565620fc540c5bd946f0807a1bd118972",
+      "bytes": 32768
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/core.10d",
+      "sha256": "f40c99a9780256525548a6138045c9470e1ccb65337012e92b3b9a4aed306498",
+      "bytes": 1065472
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/left-foot.10d",
+      "sha256": "a92639b7a813043a66595e4073324146f28a2a3ff6ab2f258490c90898be3739",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/left-hand.10d",
+      "sha256": "1b63738ceefff5998c218a7cb725f635004b51ed8cb6c90699c00b6a6e5243e4",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/metanephros-l.10d",
+      "sha256": "05751901d81d45a9a20241c99ef4b755b6a501c35570cf6621dc7e86ee108b87",
+      "bytes": 16576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/metanephros-r.10d",
+      "sha256": "baa8d9583c0979be5d1582ba5b59d291ec10db3e4c5789894a478889d7fe2e95",
+      "bytes": 16576
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/myocardium.10d",
+      "sha256": "0051f83006ac1d49973deb9525eb9711531c367c01aeefdaddd9a2dda021de1e",
+      "bytes": 15808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/neurocoel.10d",
+      "sha256": "ad172669a5a65bacb0b37dea09efa375c0af66d5f5d8a06260c097992660c3ae",
+      "bytes": 112064
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/pericardium.10d",
+      "sha256": "989832f5d3220a6ba346da82a5089b454bbbf13dcee550fecd4f4bf6827acbf9",
+      "bytes": 132160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/right-foot.10d",
+      "sha256": "ef812508d04a5c13e0bc437b80c4492dedf02477d4b5da8e88cfd01572d5e046",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/export/stages/cs23/right-hand.10d",
+      "sha256": "07d9cd361bafbeeaf8a0484aef633669ca60d1d1f290155703475065f61112c2",
+      "bytes": 36736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs19.log",
+      "sha256": "6507f9a7d8af8ce2b85cc2d6f416e1d79ce2c1296c80aea31bc241a3d9abdba5",
+      "bytes": 135
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs20.log",
+      "sha256": "a9823fb3446b46260b3a6ae5f762304b0478eca2ecc3c57ec0e63b6119912600",
+      "bytes": 135
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs21.log",
+      "sha256": "4d68817838c672003b18f809584c84c7f5406d2002be0e1136f45ddab7d0e33e",
+      "bytes": 135
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs22.log",
+      "sha256": "e119aba28b552f729e3f73c5265e3619387b4eb4cbe35ee9836b9d0018902d4d",
+      "bytes": 135
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs23.log",
+      "sha256": "c12da05b063f39a265b648f7e63db6a68994f40898c3c76064279cfcf1a02177",
+      "bytes": 135
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs19/front-view-assumed.png",
+      "sha256": "340e712f515486af1b2f37bab81552146f22e3e47856323f5b0ecf81f3b18823",
+      "bytes": 134483
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs19/index.html",
+      "sha256": "5209242669ae9262491786fce7c72bcdcd13dd0d2635be89a81182073368509a",
+      "bytes": 582604
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs19/review-receipt.json",
+      "sha256": "b931339590f1b7292edef534f39a8917bbfba89ad9a477fe5170937fb9ad32f4",
+      "bytes": 3689
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs19/side-view-assumed.png",
+      "sha256": "5a425672bc531e43da7218dd97c4bd36962899655ec39ac44815b83f46bb697e",
+      "bytes": 162100
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs19/three-quarter-view-assumed.png",
+      "sha256": "de35bf2a5e1c6eda7742864dedc87c926280ff99d0551f4bf069689f12a70c89",
+      "bytes": 123496
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs20/front-view-assumed.png",
+      "sha256": "8e5411388d505e69133386cdd18491533023250823ef9fe28f6ed24e36d6b7de",
+      "bytes": 132299
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs20/index.html",
+      "sha256": "f56b32773be03617811178f89a1fda068bccdfc334171578472c5264c5bed7cc",
+      "bytes": 582939
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs20/review-receipt.json",
+      "sha256": "718dc7796347aa127e16fdb9e526a902b09c1a86e4d92e972aba526e92bc74bf",
+      "bytes": 3688
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs20/side-view-assumed.png",
+      "sha256": "19426e900784129f06ec8d8617ee81b18bfc53c7a0d1ccd7d95e2f5640a244d9",
+      "bytes": 163796
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs20/three-quarter-view-assumed.png",
+      "sha256": "51257f9fe46d558a9ec3f6f84fc96c9325ce23ff4b43a839424c77f583536c37",
+      "bytes": 124239
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs21/front-view-assumed.png",
+      "sha256": "45e9397c6c67c1276e885847fe8df36b3c4a45453eb5e198fe48c7611cc70ac9",
+      "bytes": 131668
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs21/index.html",
+      "sha256": "9b622a0cc3cc404780324041ad9c475aeae5d754e54cc3cc0f60d409a6f77b0e",
+      "bytes": 583651
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs21/review-receipt.json",
+      "sha256": "ce8d6bfc2172466c7657553079cafcc20ad59677007c4aa8d31cec3b838ccdc7",
+      "bytes": 3672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs21/side-view-assumed.png",
+      "sha256": "971388bd5b87710af9b0b744769a326778b89c79243493e66d6f517780abc06e",
+      "bytes": 163857
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs21/three-quarter-view-assumed.png",
+      "sha256": "211bc6906ff1d525832268131dd58564a7019e3fc72a9e567c04d5d89921b0fa",
+      "bytes": 125355
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs22/front-view-assumed.png",
+      "sha256": "28ad35a92a7692aa4efd9435a0955d0ee3655e1dba229678d9aca1ce5b2c0257",
+      "bytes": 133366
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs22/index.html",
+      "sha256": "b451b06d7d61ea0ad0cc9e660d8d7a60b612e2c1b5b0504b790c3dde0e22e216",
+      "bytes": 587364
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs22/review-receipt.json",
+      "sha256": "0f9807db9d0df7ed19cb2b343b2a9610b6b004fca38745535c1f34b8f542ffb8",
+      "bytes": 3681
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs22/side-view-assumed.png",
+      "sha256": "36e7ca288ac450cbd98295feed1c11093572d75e9b5ba386cd4d19f6bd96a14f",
+      "bytes": 164885
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs22/three-quarter-view-assumed.png",
+      "sha256": "ae69d843ccfd7250bd06f1b7059c6443d9cf984d77a411e08bc1bd1a928c0452",
+      "bytes": 125404
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs23/front-view-assumed.png",
+      "sha256": "4c913fcb04b3881d5c5fadf88b2ab91d6e9cc20c73bde613b70c63908ed41f05",
+      "bytes": 133692
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs23/index.html",
+      "sha256": "673d105ab3ff9ad76f4ce886ecb58c89da47f7cc7ba77a83e426dcd5d2d6c00f",
+      "bytes": 588191
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs23/review-receipt.json",
+      "sha256": "101eac5e52631f7c3d18c46d5b572246b8a173a76ee8b9e484d55f0bc5b600b2",
+      "bytes": 3676
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs23/side-view-assumed.png",
+      "sha256": "aa3a3226340d1411b5d2420231c1a532803e68ea296f59227b5162fad5f7fc77",
+      "bytes": 164873
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave83/embryo-cs19-cs23-complete-r3/canonical/supplementary/cs23/three-quarter-view-assumed.png",
+      "sha256": "73567f0fcab8ba6551900eef8e8d7bad8668563489c476b41c54f0933a2938c0",
+      "bytes": 125717
+    }
+  ]
+}
